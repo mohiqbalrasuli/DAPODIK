@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\MadrasahController;
+use App\Http\Controllers\MuridController;
 use App\Http\Controllers\PengajarController;
 use Illuminate\Support\Facades\Route;
 
@@ -26,3 +27,11 @@ Route::post('/pengajar/store', [PengajarController::class, 'store']);
 Route::get('/pengajar/edit/{id}', [PengajarController::class, 'edit']);
 Route::post('/pengajar/update/{id}', [PengajarController::class, 'update']);
 Route::get('/pengajar/delete/{id}', [PengajarController::class, 'destroy']);
+
+// murid
+Route::get('/murid',[MuridController::class,'index']);
+Route::get('/murid/create',[MuridController::class,'create']);
+Route::post('/murid/store',[MuridController::class,'store']);
+Route::get('/murid/edit/{id}',[MuridController::class,'edit']);
+Route::post('/murid/update/{id}',[MuridController::class,'update']);
+Route::get('/murid/delete/{id}',[MuridController::class,'destroy']);

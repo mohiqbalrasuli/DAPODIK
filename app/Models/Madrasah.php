@@ -18,4 +18,8 @@ class Madrasah extends Model
     {
         return $this->hasMany(Pengajar::class);
     }
+    public function murid()
+    {
+        return $this->hasMany(Murid::class);
+    }
 }

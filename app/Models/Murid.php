@@ -16,4 +16,9 @@ class Murid extends Model
         'kelas',
         'madrasah_id',
     ];
+
+    public function Madrasah()
+    {
+        return $this-> belongsTo(Madrasah::class);
+    }
 }

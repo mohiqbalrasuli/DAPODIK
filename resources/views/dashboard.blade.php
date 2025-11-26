@@ -1,4 +1,7 @@
 @extends('layout.template_admin')
+@section('title')
+    <title>Dapodik - MD Ranting</title>
+@endsection
 @section('content')
     <div class="container-fluid">
         <!-- *************************************************************** -->

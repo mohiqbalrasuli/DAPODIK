@@ -1,4 +1,7 @@
 @extends('layout.template_admin')
+@section('title')
+    <title>Data Madrasah</title>
+@endsection
 @section('content')
     <div class="container-fluid">
         <div class="col-12">
